@@ -1,3 +1,5 @@
+# https://docs.google.com/document/d/1j0sqshtaLDEFtlAOl1VL8kEpE0WLwYrkwg3YakB1hAA/edit?usp=sharing
+
 # P.O.S.E. — Public Android Source
 
 **Posture Optimizer & Support Engine** is an Android sitting-posture coach. A phone watches the user from the side, estimates body landmarks, classifies posture over time, and can request short spoken guidance from Gemini. A session ends with a readable report and an optional Gemini recap with advice.
