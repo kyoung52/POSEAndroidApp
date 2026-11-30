@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="forest">#FF1B4332</color>
+    <color name="moss">#FF2D6A4F</color>
+    <color name="mist">#FFF3F6F2</color>
+    <color name="ink">#FF14231A</color>
+    <color name="muted">#FF5C6B62</color>
+    <color name="card_stroke">#FFD7E0D8</color>
+    <color name="accent_base">#FF1D3557</color>
+    <color name="accent_tuned">#FF9B2226</color>
+    <color name="error">#FF9B2226</color>
+    <color name="session_start">#FF00695C</color>
+    <color name="session_stop">#FFF5C451</color>
+    <color name="session_stop_text">#FF3D2C00</color>
+    <color name="session_disabled">#FFD7E3DF</color>
+    <color name="session_disabled_text">#FF435A54</color>
+    <color name="report_background">#FFFFFFFF</color>
+    <color name="report_text">#FF15251E</color>
+    <color name="report_secondary">#FF41534A</color>
+    <color name="report_soft">#FFE8F4EE</color>
+</resources>

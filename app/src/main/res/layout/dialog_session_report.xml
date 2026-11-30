@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/reportScroll" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/report_background" android:fillViewport="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/session_finished" android:textColor="@color/report_text" android:textSize="30sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/report_intro" android:textColor="@color/report_secondary" android:textSize="20sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="20dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/report_time_label" android:textColor="@color/report_secondary" android:textSize="18sp" />
+                <TextView android:id="@+id/reportDuration" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/report_text" android:textSize="32sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/report_steady_label" android:textColor="@color/report_secondary" android:textSize="18sp" />
+                <TextView android:id="@+id/reportSteady" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/session_start" android:textSize="44sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:background="@drawable/bg_report_coach" android:padding="16dp" android:orientation="vertical">
+            <TextView android:id="@+id/recapTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/report_coach_title" android:textColor="@color/report_text" android:textSize="26sp" android:textStyle="bold" />
+            <ProgressBar android:id="@+id/recapProgress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="12dp" android:indeterminate="true" />
+            <TextView android:id="@+id/recapStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/report_recap_loading" android:textColor="@color/report_secondary" android:textSize="20sp" />
+            <TextView android:id="@+id/recapText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/report_text" android:textSize="24sp" android:lineSpacingExtra="5dp" android:textIsSelectable="true" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/buttonReadRecap" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:visibility="gone" android:text="@string/report_read_recap" android:textAllCaps="false" android:textSize="20sp" android:textColor="@color/white" app:backgroundTint="@color/session_start" app:cornerRadius="12dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/buttonRetryRecap" style="?attr/materialButtonOutlinedStyle" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:visibility="gone" android:text="@string/report_retry_recap" android:textAllCaps="false" android:textSize="20sp" android:textColor="@color/report_text" app:strokeColor="@color/session_start" />
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/report_posture_label" android:textColor="@color/report_text" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:id="@+id/reportBreakdown" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:lineSpacingExtra="6dp" android:textColor="@color/report_text" android:textSize="22sp" />
+        <TextView android:id="@+id/reportCoverage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/report_secondary" android:textSize="18sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/report_note" android:textColor="@color/report_secondary" android:textSize="16sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/report_privacy" android:textColor="@color/report_secondary" android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

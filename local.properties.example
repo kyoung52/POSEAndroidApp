@@ -1,0 +1,10 @@
+# Android Studio normally generates local.properties for your machine.
+# For command-line builds, copy this to local.properties and set your own SDK path.
+sdk.dir=/absolute/path/to/Android/Sdk
+
+# Optional HTTPS origin/base path of YOUR protected coaching service.
+# Leaving this blank disables all cloud coaching.
+pose.geminiBaseUrl=
+
+# No API keys, service-account credentials, or long-lived bearer tokens belong here.
+# User authentication must be integrated separately; see README.md.

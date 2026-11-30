@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.POSE.SessionReport" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="colorPrimary">@color/session_start</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/report_background</item>
+        <item name="colorSurfaceContainer">@color/report_background</item>
+        <item name="colorSurfaceContainerHigh">@color/report_background</item>
+        <item name="colorOnSurface">@color/report_text</item>
+        <item name="colorOnSurfaceVariant">@color/report_secondary</item>
+        <item name="android:colorBackground">@color/report_background</item>
+        <item name="android:textColorPrimary">@color/report_text</item>
+        <item name="android:textColorSecondary">@color/report_secondary</item>
+    </style>
+</resources>

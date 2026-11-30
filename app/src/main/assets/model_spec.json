@@ -1,0 +1,100 @@
+{
+  "outputs": [
+    "forward_head",
+    "slouched",
+    "transient"
+  ],
+  "output_activation": "sigmoid",
+  "good_tag": "good",
+  "gate_class": "transient",
+  "alert_zones": {
+    "forward_head": "neck",
+    "slouched": "lower_back"
+  },
+  "alerts": {
+    "prob_threshold": 0.6,
+    "per_class_threshold": {},
+    "gate_threshold": 0.5,
+    "persist_s": 5.0,
+    "cooldown_s": 20.0
+  },
+  "fps": 15,
+  "window": 60,
+  "num_features": 42,
+  "feature_names": [
+    "neck_angle",
+    "trunk_angle",
+    "hip_angle",
+    "head_tilt",
+    "head_fwd",
+    "shoulder_fwd",
+    "ear_height",
+    "torso_ratio",
+    "thigh_angle",
+    "knee_angle",
+    "shoulder_line",
+    "nose_x",
+    "nose_y",
+    "ear_x",
+    "ear_y",
+    "shoulder_x",
+    "shoulder_y",
+    "elbow_x",
+    "elbow_y",
+    "wrist_x",
+    "wrist_y",
+    "knee_x",
+    "knee_y",
+    "ankle_x",
+    "ankle_y",
+    "vis_ear",
+    "vis_shoulder",
+    "vis_hip",
+    "vis_knee",
+    "vis_ankle",
+    "detected",
+    "d_neck_angle",
+    "d_trunk_angle",
+    "d_hip_angle",
+    "d_head_tilt",
+    "d_head_fwd",
+    "d_shoulder_fwd",
+    "d_ear_height",
+    "d_torso_ratio",
+    "d_thigh_angle",
+    "d_knee_angle",
+    "d_shoulder_line"
+  ],
+  "mediapipe_indices": {
+    "left": [
+      0,
+      7,
+      11,
+      13,
+      15,
+      23,
+      25,
+      27
+    ],
+    "right": [
+      0,
+      8,
+      12,
+      14,
+      16,
+      24,
+      26,
+      28
+    ],
+    "order": [
+      "nose",
+      "ear",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "hip",
+      "knee",
+      "ankle"
+    ]
+  }
+}
